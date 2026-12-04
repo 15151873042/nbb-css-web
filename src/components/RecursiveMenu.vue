@@ -19,29 +19,32 @@ defineProps(['menus'])
 </script>
 
 <style scoped lang="scss">
+$menu-color: #004889;
+$menu-color-inverse: #ffffff;
+
 .sider-menu-column {
   padding: 0 8px;
-  //background-color: lightgoldenrodyellow;
-}
 
-.sider-menu-item {
-  cursor: pointer;
-  padding-left: 24px;
-  margin-bottom: 10px;
-  line-height: 24px;
-  font-size: 14px;
-  font-family: PingFang SC;
-  color: #004889;
-  border-radius: 3px;
-  transition: all 0.3s;
-}
-.sider-menu-item:hover {
-  background-color: #eef2f6;
-  color: #112c5b;
-}
+  .sider-menu-item {
+    cursor: pointer;
+    padding-left: 24px;
+    margin-bottom: 10px;
+    line-height: 24px;
+    font-size: 14px;
+    font-family: PingFang SC;
+    color: $menu-color;
+    border-radius: 3px;
+    transition: all 0.3s;
 
-.sider-menu-item-text {
-  flex: 1;
-  white-space: normal;
+    &:hover {
+      background-color: $menu-color;
+      color: $menu-color-inverse;
+    }
+
+    .sider-menu-item-text {
+      flex: 1;
+      white-space: normal;
+    }
+  }
 }
 </style>

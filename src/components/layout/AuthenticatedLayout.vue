@@ -19,12 +19,10 @@ const siderMenuRef = ref()
 
 const handleMenuIconClick = () => {
   siderMenuRef.value?.toggleDrawer()
-  console.log('toggle-menu')
 }
 
 const handleHeaderClick = () => {
   siderMenuRef.value?.closeDrawer()
-  console.log('header click')
 }
 </script>
 
